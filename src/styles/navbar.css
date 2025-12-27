@@ -1,0 +1,105 @@
+/* Barra superior */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  padding: 25px 80px;
+  border-bottom: 1px solid #333;
+}
+
+.top-bar .social-icons a {
+  margin-right: 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+.top-bar .social-icons a:hover {
+  color: black;
+}
+
+.top-bar .right-icons a:hover {
+  color: #d2aa59;
+}
+
+/* Navbar principal */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  padding: 15px 70px;
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo .logo-icon {
+  width: 110px;
+  height: 110px;
+  margin-right: 10px;
+}
+/* 
+.navbar .logo .brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+} */
+
+/* .navbar .logo .tagline {
+  font-size: 14px;
+  margin-left: 5px;
+} */
+
+.navbar .menu a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+/* Efecto hover para los enlaces */
+.navbar .menu a:hover {
+  color: #d2aa59; /* Cambiar el color al pasar el mouse */
+}
+
+.navbar .navbar-icons a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Idiomas */
+.language-selector {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+}
+
+.language-selector li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.flag {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+.language-selector h3 {
+  font-size: 12px;
+  margin: 0;
+  font-weight: normal;
+}

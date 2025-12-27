@@ -1,0 +1,239 @@
+.catalog-container {
+  padding: 40px 20px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.catalog-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #1f4590;
+}
+
+.collections-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.collection-card {
+  background-color: #f5f5f5;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.collection-card:hover {
+  transform: translateY(-5px);
+}
+
+.collection-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.collection-card h3 {
+  margin: 15px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.products-section {
+  animation: slideUp 0.6s ease forwards;
+  background-color: #fff;
+  margin-bottom: 160px;
+}
+
+.back-button {
+  background-color: transparent;
+  color: #b48d4f;
+  border: 1px solid #b48d4f;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  background-color: #b48d4f;
+  color: white;
+}
+
+.back-button:focus {
+  outline: none;
+}
+
+/* PRODUCTOS */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-image-wrapper {
+  width: 100%;
+  height: 250px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.product-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-name {
+  /* font-family: "Georgia", serif; */
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2d2d2d;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #b48d4f;
+  margin-bottom: 15px;
+}
+
+/* Opcionales: Estilo para las imágenes y productos "Brillo Mágico" */
+.product-image-wrapper img {
+  object-fit: contain;
+}
+
+.color-dots {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 1px solid #000000;
+  transition: background-color 0.3s ease;
+}
+
+.dot:hover {
+  opacity: 0.8;
+}
+
+.blue {
+  background-color: #2c62ff;
+}
+
+.beige {
+  background-color: #ede8d0;
+}
+
+.white {
+  background-color: #ffffff;
+}
+
+.pink {
+  background-color: #ffc0cb;
+}
+
+.green {
+  background-color: #4caf50;
+}
+
+.gray {
+  background-color: #808080;
+}
+
+.dot.blue:hover {
+  background-color: #1d50e0;
+}
+
+.dot.beige:hover {
+  background-color: #e3e3d1;
+}
+
+.dot.white:hover {
+  background-color: #f4f4f4;
+}
+
+.dot.pink:hover {
+  background-color: #ff78b7;
+}
+
+.dot.green:hover {
+  background-color: #45a049;
+}
+
+.dot.gray:hover {
+  background-color: #707070;
+}
+
+.order-button {
+  background-color: #333;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  width: 100%;
+}
+
+.order-button:hover {
+  background-color: #333;
+}
+
+Prueba
+/* Asegúrate de tener clases para las imágenes */
+.product-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: opacity 0.3s ease-in-out;
+}
+/* Hacer la transición suave */
+
+/* Por defecto la imagen cerrada (invisible cuando hover) */
+/* .product-image-wrapper img.closed {
+  opacity: 1;
+} */
+
+/* Cuando pasas el cursor, la imagen abierta se hace visible */
+/* .product-image-wrapper img.open {
+  opacity: 0;
+} */

@@ -1,0 +1,46 @@
+{
+  "navBar": {
+    "nb1": "Home",
+    "nb2": "Products",
+    "nb3": "Tips",
+    "nb4": "About",
+    "nb5": "Contact",
+    "nb6": "Spanish",
+    "nb7": "English"
+  },
+  "home": {
+    "tittleh": "Product Category",
+    "h1": "Magic Cloth",
+    "h2": "Magic Shine",
+    "h3": "Magic Cream"
+  },
+  "seccion3": {
+    "tittleh2": "Learn how to properly clean your jewelry with each of our products",
+    "subtittle": "How to clean your jewelry with...",
+    "boton": "Explore More"
+  },
+  "seccion4": {
+    "tittleh3": "Customers who have trusted our in products"
+  },
+  "seccion5": {
+    "tittleh4": "Sioux Inka Services",
+    "subtittle1": "Shipping across Perú and Worldwide",
+    "subtittle2": "Packaging",
+    "subtittle3": "Pick up in Store",
+    "text1": "We deliver our jewelry cleaning products to every corner of Peru and abroad. Each order is carefully packed to ensure your products arrive safely and ready to use. Make your jewelry shine like new.",
+    "text2": "Our jewelry cleaning products are carefully packaged to ensure that the first impression is as remarkable as the cleaning results they deliver.",
+    "text3": "Place your order online and pick it up at our store. It's easy and convenient: shop from anywhere and pick up your cleaning products at your convenience."
+  },
+  "footer": {
+    "tittle1": "About Us",
+    "text1": "Sioux Inka is a Peruvian company dedicated to the manufacturing, sales, distribution, and export of jewelry cleaning cloths, polishes, and creams designed to enhance the shine and polish of silver, gold, platinum, and other precious metals. Our products clean, brighten, and apply a protective agent that delays tarnishing, ensuring a professional finish and long-lasting brilliance.",
+    "tittle2": "Quick Links",
+    "subt1": "Home",
+    "subt2": "Products",
+    "subt3": "Tips",
+    "subt4": "About Us",
+    "subt5": "Contact",
+    "tittle": "Customer Service",
+    "subt6": "Contact"
+  }
+}

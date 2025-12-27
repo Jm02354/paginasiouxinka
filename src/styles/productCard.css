@@ -1,0 +1,89 @@
+/* Section layout */
+.product-section {
+  padding: 75px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+/* Grid container */
+.category-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  width: 400px;
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  transition: transform 0.3s ease;
+  border-radius: 10px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Efecto al pasar el cursor sobre la tarjeta */
+.category-card:hover .shop-button {
+  transform: translateY(0); /* Desplazamiento hacia arriba */
+  opacity: 1; /* Hacer el botón visible */
+}
+
+/* Hover en el texto de la categoría */
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+/* Text overlay */
+.text-overlay {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  right: 0;
+  padding: 40px 0px 80px 0px;
+  background-color: rgba(0, 0, 0, 0.6); /* Fondo oscuro translúcido */
+  text-align: center;
+  color: white;
+}
+
+.text-overlay h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.underline {
+  width: 30px;
+  height: 3px;
+  background-color: #d4af37;
+  margin: 8px auto 0;
+}
+
+/* Botón SHOP NOW - Inicialmente escondido debajo de la tarjeta */
+.shop-button {
+  position: absolute;
+  left: 35%;
+  transform: translateX(-50%) translateY(50px); /* Desplazado hacia abajo fuera de la vista */
+  padding: 12px 25px;
+  background-color: #d4af37; /* Dorado */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.3s ease, opacity 0.3s ease; /* Transición de deslizamiento */
+  opacity: 0; /* Oculto al principio */
+  margin-top: 15px;
+}
+
+.shop-button:hover {
+  background-color: #000; /* Fondo negro */
+  transform: translateY(0); /* Mantener la animación de desplazamiento */
+}

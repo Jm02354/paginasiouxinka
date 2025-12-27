@@ -1,0 +1,100 @@
+/* tips.css */
+.tips-container {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Banner principal */
+.banner {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.banner-img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.5
+  ); /* Fondo oscuro para mejorar la visibilidad del texto */
+  border-radius: 10px;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.banner-text p {
+  font-size: 1.5rem;
+}
+
+/* Sección de Consejos */
+.tip-section {
+  display: flex;
+  align-items: flex-start; /* Alinea el contenido al principio */
+  justify-content: space-between;
+  gap: 40px; /* Espacio entre la descripción y el video */
+  margin-bottom: 50px;
+}
+
+.tip-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.tip-text {
+  max-width: 500px;
+}
+
+.tip-text h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.step-list {
+  list-style-type: decimal;
+  margin-left: 20px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.tip-video {
+  flex-grow: 1; /* Asegura que el video tenga más espacio */
+  max-width: 600px;
+  text-align: center;
+}
+
+.video-thumbnail {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer; /* Hacer el thumbnail interactivo */
+}
+
+.tip-video p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #1f4590;
+  cursor: pointer;
+}

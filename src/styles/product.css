@@ -1,0 +1,34 @@
+.catalog-banner {
+  width: 100%;
+  height: 550px;
+  /* background-color: #1f4590; */
+  /* background-color: black; */
+  background-color: #162b4e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.banner-overlay {
+  text-align: center;
+  color: white;
+}
+
+.banner-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.banner-subtitle {
+  font-size: 18px;
+  font-style: italic;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+.catalog-banner img {
+  width: 800px;
+  height: 400px;
+}

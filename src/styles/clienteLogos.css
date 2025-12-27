@@ -1,0 +1,23 @@
+/* Contenedor principal del carrusel */
+.carousel-containers {
+  text-align: center;
+  padding: 70px;
+}
+
+/* Título del carrusel */
+.carousel-containers h2 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 100px;
+}
+
+/* Estilos de las imágenes en el carrusel */
+.carousel-containers img {
+  width: 100%;
+  max-width: 150px;
+  height: 100px;
+  object-fit: contain;
+  margin: 0 auto;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}

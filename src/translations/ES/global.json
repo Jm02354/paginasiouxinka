@@ -1,0 +1,59 @@
+{
+  "navBar": {
+    "nb1": "Inicio",
+    "nb2": "Productos",
+    "nb3": "Tips",
+    "nb4": "Acerca de",
+    "nb5": "Contacto",
+    "nb6": "Español",
+    "nb7": "Inglés"
+  },
+  "home": {
+    "tittleh": "Categoria de Productos",
+    "h1": "Paño Mágico",
+    "h2": "Brillo Mágico",
+    "h3": "Crema Mágica"
+  },
+  "seccion3": {
+    "tittleh2": "Aprende a limpiar tu joya adecuadamente con cada uno de nuestros productos",
+    "subtittle": "Como limpiar tu joya con...",
+    "boton": "Explorar más"
+  },
+  "seccion4": {
+    "tittleh3": "Clientes que han confiado en nuestros productos"
+  },
+  "seccion5": {
+    "tittleh4": "Sioux Inka Servicios",
+    "subtittle1": "Envío a todo el Perú y al Mundo",
+    "subtittle2": "Embalaje",
+    "subtittle3": "Recoge en tienda",
+    "text1": "Entregamos nuestros productos de limpieza de joyas a cada rincón de Perú y al extranjero. Cada pedido es cuidadosamente empaquetado para asegurar que tus productos lleguen de manera segura y listos para usar. Haz que tus joyas brillen como nuevas",
+    "text2": "Nuestros productos de limpieza para joyas están cuidadosamente empaquetados, asegurando que la primera impresión sea tan impresionante como los resultados de la limpieza que ofrecen.",
+    "text3": "Haz tu pedido en línea y recógelo en nuestra tienda. Es fácil y cómodo: compra desde cualquier lugar y recoge tus productos de limpieza cuando más te convenga"
+  },
+  "contact": {
+    "subtittle1": "Llámanos",
+    "p": "Horario de atención al cliente con horario de Lima, Perú",
+    "p1": "Lunes a Viernes: 10:00 - 16:30",
+    "p2": "+51941975992",
+    "subtittle2": "Envíanos un correo electrónico",
+    "p3": "Un asistente experto se pondrá en contacto con usted.",
+    "p4": "Atención en español, inglés y alemán.",
+    "btncnt": "Enviar un correo electrónico",
+    "subtittle3": "Visita nuestra tienda",
+    "p5": "Haz tu pedido desde donde estés y recoge tus productos en nuestra tienda.",
+    "p6": "Dirección: Calle Vicealmirante Carbajal 167, Lima, Miraflores."
+  },
+  "footer": {
+    "tittle1": "Acerca de",
+    "text1": "Sioux Inka es una empresa peruana dedicada a la fabricación, venta, distribución y exportación de paños, brillos y crema limpia joyas, diseñados para realizar la limpieza, brillo y pulir piezas de plata, oro, platino, entre otros.",
+    "tittle2": "Enlaces rápidos",
+    "subt1": "Inicio",
+    "subt2": "Productos",
+    "subt3": "Tips",
+    "subt4": "Acerca de",
+    "subt5": "Contacto",
+    "tittle3": "Atención al Cliente",
+    "subt6": "Contacto"
+  }
+}
