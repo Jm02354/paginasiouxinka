@@ -1,5 +1,5 @@
 import React from "react";
-import "../styles/Footer.css";
+import "../styles/footer.css";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
